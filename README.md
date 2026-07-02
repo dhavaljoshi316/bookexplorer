@@ -36,5 +36,5 @@ run below commands one by one.
 2. **npm run dev** 
 and it will launch project in localhost
 
-Thank You.
-Dhaval Joshi
+Thank You.  
+[Dhaval Joshi](https://github.com/dhavaljoshi316)
