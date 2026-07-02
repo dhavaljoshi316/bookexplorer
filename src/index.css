@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #4a2f48;
+  --color-bg-surface: #ffffff;
+  --color-text-main: #2b2e3a;
+  --color-text-muted: #8e92a2;
+  --color-brand: #7988be;
+  --color-brand-light: #eff1f7;
+  --color-danger-main: #df7356;
+}
+
+html {
+  flex: 1;
+  min-height: 100%;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  background-image: linear-gradient(to right, #1c102e, #230b1e);
+  height: 100%;
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+}
