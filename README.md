@@ -7,8 +7,7 @@ RTK: React Context is easy to setup but it causes child components to render whe
 
 Tailwind: I have chose Tailwind for styling because it is simpler to load yet Powerful enough to create smooth UI rather than choosing MUI we can say a little bit more bulky UI Kit for this Project.
 
-Central APIs and Store Files: Here I have made sure that readability can be more, and also made folders and files for more utilisation and centralisation, Logic and APIs utilities are also separate to prevent messiness in Project and also we can make it dynamic as well.
-It also makes any other code and components more clear, dynamic, readable and easy to maintain as we just have to change in one file for global Impact.
+Central APIs and Store Files: Here I have made sure that readability can be more, and also made folders and files for more utilisation and centralisation, Logic and APIs utilities are also separate to prevent messiness in Project and also we can make it dynamic as well.It also makes any other code and components more clear, dynamic, readable and easy to maintain as we just have to change in one file for global Impact.
 ---
 
 ## Technical Stack I've used in it:
